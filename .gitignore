@@ -1,0 +1,13 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# py2app build output (rebuild with: .venv/bin/python setup.py py2app)
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# macOS
+.DS_Store
